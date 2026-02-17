@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية الذكاء الاصطناعي | تعلم الهندسة البرمجية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --secondary: #8b5cf6;
+            --bg-dark: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text-main: #f8fafc;
+            --accent: #10b981;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.8;
+            background-image: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent),
+                              radial-gradient(circle at bottom left, rgba(139, 92, 246, 0.1), transparent);
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+
+        .header-section { text-align: center; margin-bottom: 60px; }
+        .header-section h1 { font-size: 3rem; font-weight: 900; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px; }
+        .header-section p { font-size: 1.2rem; opacity: 0.8; }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 24px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        h2 { color: var(--primary); margin-bottom: 20px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+        
+        .ai-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .ai-table th, .ai-table td {
+            padding: 15px;
+            text-align: right;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .ai-table th { background: var(--primary); color: white; font-weight: 900; }
+
+        .ai-tools-list { list-style: none; margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        @media (max-width: 600px) { .ai-tools-list { grid-template-columns: 1fr; } }
+
+        .tool-card {
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 15px;
+            border-right: 5px solid var(--accent);
+            transition: 0.3s;
+        }
+        .tool-link { color: var(--primary); font-weight: bold; text-decoration: none; font-size: 1.1rem; }
+
+        .github-step {
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border: 1px dashed rgba(255,255,255,0.2);
+        }
+        .github-step strong { color: var(--accent); display: block; margin-bottom: 5px; }
+
+        .preview-section { margin: 40px 0; text-align: center; }
+        .browser-mockup {
+            border: 10px solid #334155;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        iframe { width: 100%; height: 500px; border: none; background: white; }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header class="header-section">
+        <h1>مرحباً بكم في دورتنا الاحترافية</h1>
+        <p>كن أنت المهندس.. ودع الذكاء الاصطناعي يكون العامل</p>
+    </header>
+
+    <section class="card">
+        <h2>🚀 1. المنهجية الصحيحة للتعامل مع AI</h2>
+        <p>يجب أن تشرح كل ما تريده بالتفصيل؛ مثال: إذا كنت تريد بناء موقع، اشرح الواجهة الرئيسية أولاً، ثم لوحة التحكم. عند التعديل، أعطه قاعدة واضحة ليترك بقية الكود كما هو.</p>
+    </section>
+
+    <section class="card">
+        <h2>📊 2. أنواع الذكاء الاصطناعي</h2>
+        <table class="ai-table">
+            <thead>
+                <tr>
+                    <th>النوع</th>
+                    <th>الوصف</th>
+                    <th>أمثلة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>نماذج المحادثة</td>
+                    <td>تنتج النصوص والكود البرمجي وليست مخصصة للصور.</td>
+                    <td>ChatGPT</td>
+                </tr>
+                <tr>
+                    <td>الذكاء الشبيه بالإنسان</td>
+                    <td>نموذج يفكر بعقلية بشرية بالكامل (قيد التطوير).</td>
+                    <td>قيد التوليد</td>
+                </tr>
+                <tr>
+                    <td>الذكاء الفائق</td>
+                    <td>النسخ المدفوعة التي تقدم دقة واحترافية عالية.</td>
+                    <td>النسخ الـ Pro</td>
+                </tr>
+                <tr>
+                    <td>الذكاء المتعلم</td>
+                    <td>يأخذ البيانات ويطور نفسه تلقائياً دون تدخل.</td>
+                    <td>Gemini / Nano Banana</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="card">
+        <h2>🌍 3. اللغة والبيانات</h2>
+        <p>يفضل استخدام اللغة الإنجليزية لأن الذكاء الاصطناعي تدرب على Data عالمية بهذه اللغة.</p>
+    </section>
+
+    <div class="preview-section">
+        <h2 style="color: white;">📍 نموذج عملي (موقع برو كاش)</h2>
+        <p style="color: #10b981; font-weight: bold;">💡 نصيحة جربوه مفيد جداً!</p>
+        <div class="browser-mockup">
+            <iframe src="https://bader2000345.github.io/bader-lern/"></iframe>
+        </div>
+        <a href="https://bader2000345.github.io/bader-lern/" target="_blank" class="btn">زيارة الموقع بكامل الشاشة</a>
+    </div>
+
+    <section class="card">
+        <h2>🔗 4. أفضل مواقع الذكاء الاصطناعي المجانية</h2>
+        <div class="ai-tools-list">
+            <div class="tool-card">
+                <a href="https://chatgpt.com" target="_blank" class="tool-link">ChatGPT</a>
+                <p>ملك المحادثات والبرمجة.</p>
+            </div>
+            
+            <div class="tool-card">
+                <a href="https://gemini.google.com" target="_blank" class="tool-link">Google Gemini</a>
+                <p>مساعد جوجل الذكي والشامل.</p>
+            </div>
+
+            <div class="tool-card">
+                <a href="https://manus.ai" target="_blank" class="tool-link">Manus AI</a>
+                <p>مساعد "الوكيل العام" لتنفيذ مهام معقدة.</p>
+            </div>
+
+            <div class="tool-card">
+                <a href="https://claude.ai" target="_blank" class="tool-link">Claude AI</a>
+                <p>يتميز بدقة عالية جداً في كتابة الأكواد.</p>
+            </div>
+
+            <div class="tool-card">
+                <a href="https://v0.dev" target="_blank" class="tool-link">v0.dev</a>
+                <p>بناء واجهات المواقع بالوصف النصي.</p>
+            </div>
+
+            <div class="tool-card">
+                <a href="https://perplexity.ai" target="_blank" class="tool-link">Perplexity</a>
+                <p>محرك بحث ذكي يعطيك إجابات مع المصادر.</p>
+            </div>
+
+            <div class="tool-card">
+                <a href="https://leonardo.ai" target="_blank" class="tool-link">Leonardo AI</a>
+                <p>توليد صور فنية مذهلة مجاناً.</p>
+            </div>
+
+            <div class="tool-card special-tool">
+                <a href="#" target="_blank" class="tool-link">موقع ثورة (Thawra AI) 🇸🇾</a>
+                <p>مشروع سوري يدمج خدمات الـ AI باللغة العربية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>🌐 5. كيف تنشر موقعك ليراه الجميع؟</h2>
+        <p style="margin-bottom: 20px;">بعد أن انتهيت من عمل فكرتك كموقع وتريد نشره لتفيد عائلتك أو أصدقائك، فأنت الآن بحاجة لرابط عام لأن الموقع حالياً لا يعمل إلا على جهازك فقط. إليك خطوات النشر المجاني عبر <strong>GitHub</strong>:</p>
+        
+        <div class="github-step">
+            <strong>1. إنشاء مستودع جديد (Repository):</strong>
+            <p>ادخل إلى حسابك في <a href="https://github.com" target="_blank" style="color: var(--primary);">GitHub</a>، ثم من بروفايلك اضغط على علامة (+) واختر <b>New Repository</b>. أعطه اسماً (مثلاً: MySite).</p>
+        </div>
+
+        <div class="github-step">
+            <strong>2. رفع الملفات:</strong>
+            <p>اضغط على <b>uploading an existing file</b> ثم قم بسحب وإفلات ملفات موقعك (مثل index.html) داخل الموقع واضغط <b>Commit changes</b>.</p>
+        </div>
+
+        <div class="github-step">
+            <strong>3. تفعيل الرابط:</strong>
+            <p>اذهب إلى إعدادات المستودع <b>Settings</b>، ثم من القائمة الجانبية اختر <b>Pages</b>.</p>
+        </div>
+
+        <div class="github-step">
+            <strong>4. اختيار الفرع (Branch):</strong>
+            <p>تحت قسم Build and deployment، اختر <b>Main</b> بدلاً من None ثم اضغط <b>Save</b>.</p>
+        </div>
+
+        <div class="github-step" style="border-color: var(--accent);">
+            <strong>✅ مبروك!</strong>
+            <p>انتظر دقيقتين وستظهر لك رسالة في الأعلى تحتوي على رابط موقعك الجديد. يمكنك الآن إرساله لأي شخص في العالم!</p>
+        </div>
+    </section>
+
+    <footer style="text-align: center; margin-top: 50px; opacity: 0.5; font-size: 0.8rem;">
+        جميع الحقوق محفوظة © 2026 | تطوير الأكاديمية
+    </footer>
+</div>
+
+</body>
+</html>
